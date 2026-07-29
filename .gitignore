@@ -109,3 +109,4 @@ hs_err_pid*
 /scratch
 README.html
 .exercism
+.gigaide/gigaide.properties
